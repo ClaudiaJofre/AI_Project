@@ -10,6 +10,15 @@ from sklearn.metrics import accuracy_score
 
 <img width="1290" height="724" alt="image" src="https://github.com/user-attachments/assets/2eba6228-6856-46e0-9ea6-d98f78f3ca1d" />
 
+# Mostrar que se uso copilot para generar el codigo:
+ le pregunte sobre una funcion del sistema
+
+ <img width="1908" height="1014" alt="image" src="https://github.com/user-attachments/assets/919617d0-2be7-4cc9-9ec9-141f9913c1ba" />
+
+
+ # Commits : 
+ 
+
 
 # 1. Dataset de pistas musicales (bpm, nivel de energia, duracion en segundos)
 pistas_musicales = {
