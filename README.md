@@ -5,6 +5,10 @@ import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score
+Copilot:
+
+<img width="1290" height="724" alt="image" src="https://github.com/user-attachments/assets/2eba6228-6856-46e0-9ea6-d98f78f3ca1d" />
+
 
 # 1. Dataset de pistas musicales (bpm, nivel de energia, duracion en segundos)
 pistas_musicales = {
