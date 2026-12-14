@@ -17,6 +17,9 @@ from sklearn.metrics import accuracy_score
 
 
  # Commits : 
+
+ <img width="1877" height="976" alt="image" src="https://github.com/user-attachments/assets/297d1eab-f9cc-45c8-ac1d-02aab78efb22" />
+
  
 
 
